@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local data storage (JSON files for dev — replace with a real DB in production)
+/.data/
